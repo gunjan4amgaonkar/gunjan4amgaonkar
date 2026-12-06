@@ -1,0 +1,93 @@
+{
+  "_readme": "Edit this file, not README.md or profile/cards/*. Leave a value as null to hide it — the renderer never invents data. The GitHub Action re-renders on every push that touches profile/ and once a day.",
+
+  "username": "gunjan4amgaonkar",
+  "name": "Gunjan Amgaonkar",
+  "intro": "BUILDING WHAT’S NEXT.",
+  "roles": [
+    "IT Student @ Sipna COET",
+    "Python & Flask Developer",
+    "React Frontend Builder",
+    "Full-Stack Learner"
+  ],
+  "status": "BUILDING",
+  "college": "Sipna COET",
+  "location": "Amravati, India",
+  "coordinates": "20.93°N · 77.78°E",
+  "year": "2nd yr · B.Tech IT",
+  "learning": "CodeChef & HackerRank",
+  "philosophy": "Learn by building. Ship it, then make it better.",
+
+  "avatar_source": "local",
+  "_avatar_note": "\"local\" uses profile/assets/avatar.jpg, \"github\" uses your GitHub avatar.",
+
+  "technologies": {
+    "Languages": [
+      {"name": "Python", "icon": "python", "lang": "Python"},
+      {"name": "JavaScript", "icon": "javascript", "lang": "JavaScript"},
+      {"name": "HTML5", "icon": "html5", "lang": "HTML"},
+      {"name": "CSS", "icon": "css", "lang": "CSS"}
+    ],
+    "Frameworks": [
+      {"name": "Flask", "icon": "flask", "detail": "Sipna-Papers"},
+      {"name": "React", "icon": "react", "detail": "PrepAI"},
+      {"name": "Vite", "icon": "vite", "detail": "PrepAI"},
+      {"name": "Node.js", "icon": "nodedotjs", "detail": "PrepAI"},
+      {"name": "Express", "icon": "express", "detail": "PrepAI"}
+    ],
+    "Tools": [
+      {"name": "Git", "icon": "git", "detail": "version control"},
+      {"name": "GitHub", "icon": "github", "detail": "{commits} commits"},
+      {"name": "PostgreSQL", "icon": "postgresql", "detail": "Sipna-Papers"},
+      {"name": "Render", "icon": "render", "detail": "hosting"}
+    ]
+  },
+
+  "projects": [
+    {
+      "repo": "Sipna-Papers",
+      "title": "Sipna-Papers",
+      "category": "EDTECH · LIVE WEB APP",
+      "description": "Every previous-year paper (MSE 1, MSE 2, ESE) for every department at Sipna, in one place. Students upload a PDF with no login and AI files it into the right subject and semester.",
+      "stack": ["python", "flask", "postgresql", "render"],
+      "demo": "https://sipna-papers.onrender.com",
+      "art": "papers"
+    },
+    {
+      "repo": "PrepAi-placement-preparation-app",
+      "title": "PrepAI",
+      "category": "CAREER · AI PLATFORM",
+      "description": "Placement preparation platform: aptitude and coding practice, technical and HR interview prep, GD training, timed mock tests and progress analytics, with optional Gemini AI.",
+      "stack": ["react", "vite", "nodedotjs", "express"],
+      "demo": null,
+      "art": "neural"
+    }
+  ],
+
+  "journey": [
+    {"date": "2025", "type": "education", "title": "Started B.Tech IT", "sub": "Sipna COET, Amravati"},
+    {"auto": "github_join", "type": "github", "title": "Joined GitHub", "sub": "Account created"},
+    {"auto": "repo", "repo": "PrepAi-placement-preparation-app", "type": "project", "title": "Built PrepAI", "sub": "React + Express placement prep"},
+    {"auto": "repo", "repo": "Sipna-Papers", "type": "project", "title": "Launched Sipna-Papers", "sub": "Flask app, live on Render"},
+    {"auto": "now", "type": "now", "title": "Now", "sub": null}
+  ],
+
+  "platforms": {
+    "leetcode": {"username": null, "manual": null},
+    "codechef": {"username": null, "manual": null},
+    "geeksforgeeks": {"username": null, "manual": null},
+    "hackerrank": {"username": null, "manual": null}
+  },
+  "_details_note": "In technology details, {commits}, {repos} and {stars} are filled from live GitHub data.",
+  "_platforms_note": "Add a username to fetch live stats. 'manual' is used only if the live fetch fails, e.g. {\"solved\": 120, \"rating\": 1450}.",
+
+  "links": {
+    "github": "https://github.com/gunjan4amgaonkar",
+    "linkedin": "https://www.linkedin.com/in/gunjan-amgaonkar-879baa387",
+    "email": "gunjan4amgaonkar@gmail.com",
+    "leetcode": null,
+    "codechef": null,
+    "hackerrank": null,
+    "portfolio": null
+  }
+}
