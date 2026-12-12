@@ -2,15 +2,15 @@
 
 <p align="center"><img src="./profile/cards/hero.svg" width="100%" alt="Gunjan Amgaonkar: IT Student @ Sipna COET, Python &amp; Flask Developer, React Frontend Builder, Full-Stack Learner"/></p>
 
-<p align="center"><img src="./profile/cards/analytics.svg" width="100%" alt="31 contributions in the last year, 27 commits"/></p>
+<p align="center"><img src="./profile/cards/analytics.svg" width="100%" alt="32 contributions in the last year, 28 commits"/></p>
 
 <p align="center"><img src="./profile/cards/technologies.svg" width="100%" alt="Tech ecosystem"/></p>
 
-<p align="center"><img src="./profile/cards/contributions.svg" width="100%" alt="31 contributions, 3D terrain"/></p>
+<p align="center"><img src="./profile/cards/contributions.svg" width="100%" alt="32 contributions, 3D terrain"/></p>
 
 <p align="center"><img src="./profile/cards/projects.svg" width="100%" alt="Project showcase"/></p>
 
-<p align="center"><sub><b>Sipna-Papers</b> — <a href="https://github.com/gunjan4amgaonkar/Sipna-Papers">repo</a> · <a href="https://sipna-papers.onrender.com">live demo</a> &nbsp;|&nbsp; <b>PrepAI</b> — <a href="https://github.com/gunjan4amgaonkar/PrepAi-placement-preparation-app">repo</a></sub></p>
+<p align="center"><sub><b>PrepAI</b> — <a href="https://github.com/gunjan4amgaonkar/PrepAi-placement-preparation-app">repo</a></sub></p>
 
 <p align="center"><img src="./profile/cards/journey.svg" width="100%" alt="Coding journey timeline"/></p>
 
