@@ -29,7 +29,7 @@
       {"name": "CSS", "icon": "css", "lang": "CSS"}
     ],
     "Frameworks": [
-      {"name": "Flask", "icon": "flask", "detail": "Sipna-Papers"},
+      {"name": "Flask", "icon": "flask", "detail": "backend"},
       {"name": "React", "icon": "react", "detail": "PrepAI"},
       {"name": "Vite", "icon": "vite", "detail": "PrepAI"},
       {"name": "Node.js", "icon": "nodedotjs", "detail": "PrepAI"},
@@ -38,21 +38,12 @@
     "Tools": [
       {"name": "Git", "icon": "git", "detail": "version control"},
       {"name": "GitHub", "icon": "github", "detail": "{commits} commits"},
-      {"name": "PostgreSQL", "icon": "postgresql", "detail": "Sipna-Papers"},
+      {"name": "PostgreSQL", "icon": "postgresql", "detail": "database"},
       {"name": "Render", "icon": "render", "detail": "hosting"}
     ]
   },
 
   "projects": [
-    {
-      "repo": "Sipna-Papers",
-      "title": "Sipna-Papers",
-      "category": "EDTECH · LIVE WEB APP",
-      "description": "Every previous-year paper (MSE 1, MSE 2, ESE) for every department at Sipna, in one place. Students upload a PDF with no login and AI files it into the right subject and semester.",
-      "stack": ["python", "flask", "postgresql", "render"],
-      "demo": "https://sipna-papers.onrender.com",
-      "art": "papers"
-    },
     {
       "repo": "PrepAi-placement-preparation-app",
       "title": "PrepAI",
@@ -68,7 +59,6 @@
     {"date": "2025", "type": "education", "title": "Started B.Tech IT", "sub": "Sipna COET, Amravati"},
     {"auto": "github_join", "type": "github", "title": "Joined GitHub", "sub": "Account created"},
     {"auto": "repo", "repo": "PrepAi-placement-preparation-app", "type": "project", "title": "Built PrepAI", "sub": "React + Express placement prep"},
-    {"auto": "repo", "repo": "Sipna-Papers", "type": "project", "title": "Launched Sipna-Papers", "sub": "Flask app, live on Render"},
     {"auto": "now", "type": "now", "title": "Now", "sub": null}
   ],
 
