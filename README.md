@@ -2,11 +2,11 @@
 
 <p align="center"><img src="./profile/cards/hero.svg" width="100%" alt="Gunjan Amgaonkar: IT Student @ Sipna COET, Python &amp; Flask Developer, React Frontend Builder, Full-Stack Learner"/></p>
 
-<p align="center"><img src="./profile/cards/analytics.svg" width="100%" alt="55 contributions in the last year, 49 commits"/></p>
+<p align="center"><img src="./profile/cards/analytics.svg" width="100%" alt="67 contributions in the last year, 61 commits"/></p>
 
 <p align="center"><img src="./profile/cards/technologies.svg" width="100%" alt="Tech ecosystem"/></p>
 
-<p align="center"><img src="./profile/cards/contributions.svg" width="100%" alt="55 contributions, 3D terrain"/></p>
+<p align="center"><img src="./profile/cards/contributions.svg" width="100%" alt="67 contributions, 3D terrain"/></p>
 
 <p align="center"><img src="./profile/cards/projects.svg" width="100%" alt="Project showcase"/></p>
 
